@@ -4,9 +4,10 @@
 ---
 
 ### 👨‍💻 About Me
-- 🔭 Currently working on **User App (Innostax)**
-- ⚛️ Frontend: **React, JavaScript, HTML, CSS**
-- 🔐 Learning **SSH, Git, GitHub, Linux**
+- 💼 Currently working as a **Full Stack Intern at Innostax**
+- ⚛️ Skilled in **React.js, Next.js (Backend), Node.js, Express.js**
+- 💻 Strong foundation in **JavaScript, HTML, CSS**
+- 🔐 Exploring **SSH, Git, GitHub, Linux**
 - 🎯 Goal: Become a **Full-Stack Developer**
 
 ---
